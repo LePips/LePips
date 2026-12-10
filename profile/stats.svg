@@ -8,7 +8,7 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Ethan Pippin&#39;s GitHub Stats, Rank: A</title>
+        <title id="titleId">Ethan Pippin&#39;s GitHub Stats, Rank: A+</title>
         <desc id="descId">Total Commits  : 11408, Total PRs: 438, Total Issues: 148, Contributed to (last year): 13</desc>
         <style>
           .header {
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 31.419911162511443;
+        stroke-dashoffset: 31.37254808918726;
       }
     }
   
@@ -143,7 +143,7 @@
         <g class="rank-text">
           
         <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          A
+          A+
         </text>
       
         </g>
